@@ -1,10 +1,2 @@
-= Welcome to the Characters Docs
-
-*Characters* is an intuitive and versatile NPC plugin designed for *Minecraft Paper servers*, allowing you to effortlessly create and manage NPCs for quests, trading, role-play, and more.
-With *in-game customization* and a *developer-friendly API*, this plugin is perfect for adding immersive, interactive characters to enhance your server's gameplay experience.
-Whether you're designing NPCs for storytelling or custom functionality, *Characters* makes it simple!
-
-'''
-
 * https://github.com/TheNextLvl-net/characters/wiki/administration[**Administration**]
 * https://github.com/TheNextLvl-net/characters/wiki/development[**Development**]
