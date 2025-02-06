@@ -1,2 +1,0 @@
-* https://github.com/TheNextLvl-net/characters/wiki/administration[**Administration**]
-* https://github.com/TheNextLvl-net/characters/wiki/development[**Development**]
