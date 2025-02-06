@@ -33,7 +33,7 @@ Permanently deletes a character.
 
 Displays a list of all existing characters.
 
-# Character Actions
+# Character Click Actions
 
 ## Add a New Action
 
